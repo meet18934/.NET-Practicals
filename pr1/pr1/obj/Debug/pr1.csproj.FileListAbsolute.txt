@@ -1,0 +1,7 @@
+A:\Btech 5\.NET\code\pr1\pr1\bin\Debug\pr1.exe.config
+A:\Btech 5\.NET\code\pr1\pr1\bin\Debug\pr1.exe
+A:\Btech 5\.NET\code\pr1\pr1\bin\Debug\pr1.pdb
+A:\Btech 5\.NET\code\pr1\pr1\obj\Debug\pr1.csproj.AssemblyReference.cache
+A:\Btech 5\.NET\code\pr1\pr1\obj\Debug\pr1.csproj.CoreCompileInputs.cache
+A:\Btech 5\.NET\code\pr1\pr1\obj\Debug\pr1.exe
+A:\Btech 5\.NET\code\pr1\pr1\obj\Debug\pr1.pdb
